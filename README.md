@@ -71,7 +71,7 @@ Contoh response sukses:
 
 Setiap request akan disimpan ke folder terpisah (per-crawl), misalnya:
 
-- `D:/Dev/api_crawl/output/crawl_www.example.com_YYYYMMDD_HHMMSS_xxxxxx`
+- `DIRECTORY_KAMU/output/crawl_www.example.com_YYYYMMDD_HHMMSS_xxxxxx`
 
 Di dalamnya ada:
 
