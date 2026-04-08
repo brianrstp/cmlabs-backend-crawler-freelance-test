@@ -1,0 +1,370 @@
+<!doctype html>
+<!DOCTYPE html><html lang="en" style="--accent: #7c5cff;"><head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+
+  <!-- Primary SEO -->
+  <title>Infinite Saga – Turn-Based Discord RPG Bot</title>
+  <meta name="description" content="Infinite Saga is a turn-based RPG Discord bot featuring battles, gear progression, clan wars, PvE bosses, and competitive rankings. Start instantly with /play."/>
+  <meta name="keywords" content="Discord RPG bot, turn-based Discord game, Discord adventure bot, clan wars Discord, RPG Discord bot, Infinite Saga bot"/>
+  <meta name="author" content="Infinite Saga Team"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://infinitesaga.xyz/"/>
+
+  <!-- Open Graph (Discord / Facebook Embed) -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Infinite Saga – Turn-Based Discord RPG Bot"/>
+  <meta property="og:description" content="Battle, gear up, build your meta, dominate clan wars — all inside Discord. Type /play to begin your adventure."/>
+  <meta property="og:image" content="https://infinitesaga.xyz/assets/logo.png"/>
+  <meta property="og:url" content="https://infinitesaga.xyz/"/>
+  <meta property="og:site_name" content="Infinite Saga"/>
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Infinite Saga – Turn-Based Discord RPG Bot"/>
+  <meta name="twitter:description" content="A competitive turn-based RPG built for Discord. Clan wars, bosses, builds &amp; progression."/>
+  <meta name="twitter:image" content="https://infinitesaga.xyz/assets/logo.png"/>
+
+  <link rel="icon" type="image/png" href="assets/0e41498d1d3ba7.png"/>
+  <link rel="preload" href="assets/e50e2531997140.css" as="style"/>
+  <link rel="stylesheet" href="assets/e50e2531997140.css"/>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Infinite Saga",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Discord",
+    "description": "Infinite Saga is a turn-based RPG Discord bot featuring progression, clan wars, boss fights, gear systems, and competitive rankings.",
+    "image": "https://infinitesaga.xyz/assets/logo.png",
+    "url": "https://infinitesaga.xyz/",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="#s1" aria-label="Infinite Saga Home">
+      <img class="brand__logo" src="assets/0e41498d1d3ba7.png" alt="Infinite Saga logo"/>
+      <span class="brand__name">Infinite Saga</span>
+    </a>
+
+    <nav class="topbar__nav" aria-label="Primary">
+      <a class="navlink" href="#s2">Features</a>
+      <a class="navlink" href="#s3">Screens</a>
+      <a class="navlink" href="#s4">How to Play</a>
+      <a class="navlink" href="#s5">Vote</a>
+      <a class="navlink" href="#s6">Top-up</a>
+      <a class="navlink cta" id="ctaTop" href="https://discord.com/oauth2/authorize?client_id=1446084455994495007" target="_blank" rel="noopener">Play on Discord</a>
+    </nav>
+
+    <button class="menuBtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <aside class="mobileMenu" id="mobileMenu" aria-hidden="true">
+    <a href="#s2">Features</a>
+    <a href="#s3">Screens</a>
+    <a href="#s4">How to Play</a>
+    <a href="#s5">Vote</a>
+    <a href="#s6">Top-up</a>
+    <a class="cta" id="ctaMobile" href="https://discord.com/oauth2/authorize?client_id=1446084455994495007" target="_blank" rel="noopener">Play on Discord</a>
+  </aside>
+
+  <main class="rail" id="rail" aria-label="Infinite Saga Slides">
+    <!-- SLIDE 1 Hero -->
+    <section class="slide is-hero is-active" id="s1" data-bg="assets/slides/slide-1.webp" data-accent="#7c5cff" aria-label="Hero" style="--accent: #7c5cff; --bgimg: url(&#34;https://infinitesaga.xyz/assets/slides/slide-1.webp&#34;); --mx: 0px; --my: 0px;">
+      <div class="bg" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="content">
+        <p class="kicker">Turn-based Discord RPG</p>
+        <h1 class="title">Start playing — <span class="mono" style="color: blueviolet;">/play</span>.</h1>
+        <p class="lead">Infinite Saga: parties, gear, skills, boss fights, clan wars, and progression that lives right inside Discord.</p>
+
+        <div class="actions">
+          <a class="btn primary" id="ctaHero" href="https://discord.com/oauth2/authorize?client_id=1446084455994495007" target="_blank" rel="noopener">Play on Discord</a>
+          <a class="btn ghost" href="#s2">View features</a>
+          <a class="btn ghost" href="#s5">Vote</a>
+          <a class="btn ghost" href="#s6">Top-up</a>
+        </div>
+
+        <div class="chips" role="list" aria-label="Highlights">
+          <span role="listitem" class="chip">Fast onboarding</span>
+          <span role="listitem" class="chip">Turn-based combat</span>
+          <span role="listitem" class="chip">Single-command flow</span>
+        </div>
+      </div>
+
+      <div class="hint" aria-hidden="true">
+        <span>Swipe</span>
+        <div class="mouse"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 2 Features -->
+    <section class="slide" id="s2" data-bg="assets/slides/slide-2.webp" data-accent="#33d6ff" aria-label="Features" style="--accent: #33d6ff; --bgimg: url(&#34;https://infinitesaga.xyz/assets/slides/slide-2.webp&#34;); --mx: 18px; --my: 0px;">
+      <div class="bg" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="content grid2">
+        <div>
+          <p class="kicker">Features</p>
+          <h2 class="title">A clear RPG loop with a clean UI.</h2>
+          <p class="lead">the bot have so much features that are ready to use inside /play command</p>
+
+          <div class="actions">
+            <a class="btn primary" href="#s4">How to play</a>
+            <a class="btn ghost" href="#s3">Preview</a>
+          </div>
+        </div>
+
+        <div class="cardStack" aria-label="Feature cards">
+          <article class="card">
+            <h3>Turn-based battles</h3>
+            <p>Great pacing for Discord—perfect for party strategy.</p>
+          </article>
+
+          <article class="card">
+            <h3>Full Progression</h3>
+            <p>Gear, rarity, upgrades, companions and builds that have no limitation.</p>
+          </article>
+
+          <article class="card">
+            <h3>Fast start</h3>
+            <p>Single command: <span class="mono">/play</span> → enter.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3 Screens -->
+    <section class="slide" id="s3" data-bg="assets/slides/slide-3.webp" data-accent="#ff3d81" aria-label="Screens" style="--accent: #ff3d81; --bgimg: url(&#34;https://infinitesaga.xyz/assets/slides/slide-3.webp&#34;); --mx: 18px; --my: 0px;">
+      <div class="bg" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="content">
+        <p class="kicker">Screens</p>
+        <h2 class="title">Try the bot now!.</h2>
+        <p class="lead">Add the bot to your server and try it yourself.</p>
+
+        <div class="gallery" aria-label="Gallery">
+          <figure class="shot">
+            <img src="assets/6ce91002261b1a.png" alt="Screenshot 1" loading="lazy"/>
+          </figure>
+          <figure class="shot">
+            <img src="assets/8dd31d5ce308ae.png" alt="Screenshot 2" loading="lazy"/>
+          </figure>
+          <figure class="shot">
+            <img src="assets/2de250e4d2703a.png" alt="Screenshot 3" loading="lazy"/>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4 How to Play -->
+    <section class="slide" id="s4" data-bg="assets/slides/slide-4.webp" data-accent="#ffd34d" aria-label="How to Play" style="--accent: #ffd34d; --bgimg: url(&#34;https://infinitesaga.xyz/assets/slides/slide-4.webp&#34;); --mx: 18px; --my: 0px;">
+      <div class="bg" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="content grid2">
+        <div>
+          <p class="kicker">How to Play</p>
+          <h2 class="title">3 steps. You&#39;re in.</h2>
+          <p class="lead">Your character your rules.</p>
+
+          <ol class="steps">
+            <li>Invite the bot to your server.</li>
+            <li>Type <span class="mono">/play</span>.</li>
+            <li>Choose your turn-based actions and keep progressing.</li>
+          </ol>
+
+          <div class="actions">
+            <a class="btn primary" id="ctaBottom" href="https://discord.com/oauth2/authorize?client_id=1446084455994495007" target="_blank" rel="noopener">Play on Discord</a>
+            <a class="btn ghost" href="#s1">Back to top</a>
+          </div>
+        </div>
+
+        <div class="bigCard">
+          <div class="bigCard__badge">Tip</div>
+          <h3>Create your own path</h3>
+          <p>You can create your Meta, focusing on defense, speed, critical, or else.</p>
+          <p class="small"><a href="https://top.gg/bot/1446084455994495007">
+              <img src="assets/7919717e0fe59d.svg"/>
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5 Vote -->
+    <section class="slide" id="s5" data-bg="assets/slides/slide-5.webp" data-accent="#7cffb5" aria-label="Vote" style="--accent: #7cffb5; --bgimg: url(&#34;https://infinitesaga.xyz/assets/slides/slide-5.webp&#34;); --mx: 18px; --my: 0px;">
+      <div class="bg" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="content">
+        <p class="kicker">Vote</p>
+        <h2 class="title">Vote for the bot and help it rank higher.</h2>
+        <p class="lead">Pick a platform below.</p>
+
+        <div class="voteGrid" aria-label="Vote links">
+          <article class="card">
+            <h3>Top.gg</h3>
+            <p>vote for every 12 hour in top.gg <br/><i>(weekly x2 bonus)</i>.</p>
+            <div class="actions">
+              <a class="btn primary" id="voteTopgg" href="https://top.gg/bot/1446084455994495007/vote" target="_blank" rel="noopener">Vote on Top.gg</a>
+            </div>
+          </article>  
+
+          <article class="card">
+            <h3>Rank.Top</h3>
+            <p>Vote for every 12 hour in rank.top<br/><i>you can also do top-up here</i></p>
+            <div class="actions">
+              <a class="btn primary" id="voteRanktop" href="https://rank.top/bot/infinite-saga/vote" target="_blank" rel="noopener">Vote on Rank.Top</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>DiscordBotList</h3>
+            <p>Vote for every 12 hour in discordbotlist.com</p>
+            <div class="actions">
+              <a class="btn primary" id="voteDbl" href="https://discordbotlist.com/bots/infinite-saga/upvote" target="_blank" rel="noopener">Vote on DiscordBotList</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="actions" style="margin-top: 10px">
+            <a class="btn ghost" href="#s6">Go to Top-up</a>
+            <a class="btn ghost" href="#s1">Back to top</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6 Top-up -->
+    <section class="slide" id="s6" data-bg="assets/slides/slide-6.webp" data-accent="#ff8a3d" aria-label="Top-up" style="--accent: #ff8a3d; --bgimg: url(&#34;https://infinitesaga.xyz/assets/slides/slide-6.webp&#34;); --mx: 18px; --my: 0px;">
+      <div class="bg" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="content">
+        <p class="kicker">Top-up</p>
+        <h2 class="title">Top up to support the bot.</h2>
+        <p class="lead">All the listed here are official page where you can do Top-Up for supporting the bot.</p>
+
+        <div class="topupGrid" aria-label="Topup packages">
+          <article class="card">
+            <h3>PayPal</h3>
+            <p>Top-Up in rank.top Infinite Saga official page.</p>
+            <div class="actions">
+              <a class="btn primary" id="topupStarter" href="https://rank.top/bot/infinite-saga?page=shop" target="_blank" rel="noopener">Buy with Paypal</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Re-sellers</h3>
+            <p>Join support server &amp; Buy it with your currencies from the official re-sellers</p>
+            <div class="actions">
+              <a class="btn primary" id="topupAdventurer" href="https://discord.gg/DJyvMwxfFH" target="_blank" rel="noopener">Support Server</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Direct Transfer</h3>
+            <p><!-- Buy from our official site. <br> --><i>Keep Supporting the bot and we will update when we ready.</i></p>
+            <div class="actions">
+              <a class="btn primary disabled" id="topupFounder" href="soon" aria-disabled="true">
+                (Coming Soon)
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="actions">
+          <!-- <a class="btn ghost" id="topupMain" href="#" target="_blank" rel="noopener">Open Top-up page</a> -->
+          <a class="btn ghost" href="#s1">Back to top</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: Our Team (Staff List) -->
+<section class="slide" id="s7" data-bg="assets/slides/slide-7.webp" data-accent="#5865F2" aria-label="Our Team" style="--accent: #5865F2; --bgimg: url(&#34;https://infinitesaga.xyz/assets/slides/slide-7.webp&#34;); --mx: 18px; --my: 0px;">
+    <div class="bg" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    
+    <div class="content">
+        <p class="kicker">The Team</p>
+        <h2 class="title">Meet the creators behind Infinite Saga.</h2>
+        <p class="lead">Passionate Staff&#39;s working to build the best RPG experience on Discord.</p>
+
+        <!-- Wadah slider staf -->
+        <div class="staff-slider-container" aria-label="Staff members">
+            <!-- Tombol navigasi (Opsional untuk Desktop) -->
+            <button class="staff-nav-btn prev" id="staff-prev" aria-label="Previous staff">&lt;</button>
+            
+            <div class="staff-track" id="staff-slider"><div class="staff-card">
+        <div class="staff-avatar-wrapper">
+          <img class="staff-avatar" src="assets/07bedcc6c82e67.png" alt="watsonrocinante" loading="lazy"/>
+          <span class="owner-crown">👑 Owner</span>
+        </div>
+        <p class="staff-name">watsonrocinante</p>
+        <p class="staff-role">Staff Developer</p>
+      </div><div class="staff-card">
+        <div class="staff-avatar-wrapper">
+          <img class="staff-avatar" src="assets/f75298e36117ea.png" alt="que3n_nevercry" loading="lazy"/>
+          
+        </div>
+        <p class="staff-name">que3n_nevercry</p>
+        <p class="staff-role">Staff Artist</p>
+      </div><div class="staff-card">
+        <div class="staff-avatar-wrapper">
+          <img class="staff-avatar" src="assets/3bebc33fe6b02d.png" alt="voo28" loading="lazy"/>
+          
+        </div>
+        <p class="staff-name">voo28</p>
+        <p class="staff-role">Staff eDiscovery</p>
+      </div><div class="staff-card">
+        <div class="staff-avatar-wrapper">
+          <img class="staff-avatar" src="assets/25c9574dcc1d17.png" alt="zenstie" loading="lazy"/>
+          
+        </div>
+        <p class="staff-name">zenstie</p>
+        <p class="staff-role">Staff Member</p>
+      </div></div>
+            
+            <button class="staff-nav-btn next" id="staff-next" aria-label="Next staff">&gt;</button>
+        </div>
+        
+        <div class="actions" style="margin-top: 10px;">
+            <a class="btn ghost" href="#s6">Go to Top-up</a>
+            <a class="btn ghost" href="#s1">Back to top</a>
+        </div>
+    </div>
+</section>
+
+  </main>
+
+<!-- GANTI BAGIAN FOOTER INI -->
+<footer class="footer">
+    <div style="display: flex; gap: 20px;">
+        <span><span id="year">2026</span> © Infinite Saga</span>
+        <a href="privacy-policy/" style="text-decoration: underline;">Privacy Policy</a>
+        <a href="tos/" style="text-decoration: underline;">Terms of Service</a>
+    </div>
+    <a href="#s1">Top</a>
+</footer>
+
+  <div class="dots" id="dots" aria-label="Slide navigation"><button class="dot is-active" type="button" aria-label="Go to slide 1"></button><button class="dot" type="button" aria-label="Go to slide 2"></button><button class="dot" type="button" aria-label="Go to slide 3"></button><button class="dot" type="button" aria-label="Go to slide 4"></button><button class="dot" type="button" aria-label="Go to slide 5"></button><button class="dot" type="button" aria-label="Go to slide 6"></button><button class="dot" type="button" aria-label="Go to slide 7"></button></div>
+
+  <script src="assets/aee3399ee6e170.js" defer=""></script>
+
+
+</body></html>
